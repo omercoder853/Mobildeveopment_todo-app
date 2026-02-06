@@ -1,0 +1,77 @@
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+    mainContainer:{
+        display:'flex',
+        flexDirection:'column',
+        alignItems:'center',
+        flex:1
+    },
+    profileArea:{
+        display:'flex',
+        flexDirection:'row',
+        alignItems:'center',
+        paddingVertical:30,
+        paddingHorizontal:20,
+        width:'100%'
+    },
+    profileImage:{
+        width:30,
+        aspectRatio:1,
+        borderRadius:15,
+        marginLeft:5
+    },
+    createTodoArea :{
+        display:'flex',
+        flexDirection:'column',
+        padding:30,
+        width:'90%',
+        borderRadius:25,
+        borderWidth:1,
+        elevation:5,
+        backgroundColor:'white'
+
+    },
+    textInput:{
+        backgroundColor:'white',
+        paddingHorizontal:20,
+        paddingVertical:15,
+        borderWidth:1,
+        borderRadius:25,
+        marginTop:15,
+        marginBottom:20,
+        elevation:5
+    },
+    createButton:{
+        backgroundColor:'#51994E',
+        alignItems:'center',
+        paddingVertical:7,
+        borderRadius:25,
+        elevation:10
+    },
+    filterArea:{
+        display:'flex',
+        flexDirection:'row',
+        justifyContent:'space-evenly'
+    },
+    filter:{
+        padding:5,
+        borderRadius:25,
+        flex:1,
+        marginHorizontal:5
+    },
+    todosArea:{
+        flex:1,
+        width:'100%',
+        marginTop:30,
+        paddingHorizontal:25
+    },
+    taskCard:{
+        padding:20,
+        borderWidth:1,
+        borderRadius:15,
+        marginBottom:10,
+        elevation:5,
+        backgroundColor:'white'
+    },
+})
