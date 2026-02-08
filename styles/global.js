@@ -74,4 +74,11 @@ export const styles = StyleSheet.create({
         elevation:5,
         backgroundColor:'white'
     },
+    deleteArea:{
+        paddingHorizontal:15,
+        justifyContent:'center',
+        backgroundColor:'#FF6B6B',
+        marginBottom:10,
+        borderRadius:15
+    }
 })
